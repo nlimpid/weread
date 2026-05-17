@@ -1,0 +1,41 @@
+[package]
+name = "weread"
+description = "LLM-friendly CLI and Rust library for WeRead (微信读书) Agent Gateway"
+authors.workspace = true
+edition.workspace = true
+homepage.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+version.workspace = true
+readme = "../README.md"
+keywords = ["weread", "cli", "llm", "claude", "skill"]
+categories = ["command-line-utilities", "api-bindings"]
+exclude = ["tests/**", "weread-skills-original/**"]
+
+[[bin]]
+name = "weread"
+path = "src/main.rs"
+
+[lib]
+name = "weread"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow = { workspace = true }
+clap = { workspace = true }
+fastrace = { workspace = true }
+jiff = { workspace = true }
+log = { workspace = true }
+logforth = { workspace = true }
+reqwest = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+pretty_assertions = { workspace = true }
+
+[lints]
+workspace = true
